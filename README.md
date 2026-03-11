@@ -19,4 +19,4 @@ Bags are created with the tool [kitti2bag](https://github.com/tomas789/kitti2bag
 
 2023-02-25 Thesis pdf was added
 
-N.B.: This code is highly messy and chaotic. I plan to refactor it entirely
+N.B.: This code is highly messy and chaotic. Beware!
